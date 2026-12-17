@@ -357,7 +357,7 @@ Welcome to PANCHI DMS BOT. Please use the bot responsibly and message only peopl
 {E_CHK} Expand your audience securely!
 🎁 Claim your <b>{free_limit} Free DMs</b> trial today.
 
-Support - @{SUPPORT_USERNAME}"""
+Support - {@PANCHIxSELLER}
 
     btns = [
         [ibtn("START MASS DM CAMPAIGN", "start_dm", style="success", icon=BTN_EMOJIS["start"])],
